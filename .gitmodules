@@ -1,4 +1,4 @@
 [submodule "KernelSU"]
 	path = KernelSU
 	url = https://github.com/its-hecker/KernelSU-Next.git
-	branch = legacy_blueline_4.9
+	branch = legacy_blueline_4.9_uapi5
